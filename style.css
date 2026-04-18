@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Oxygen,
+        Ubuntu,
+        Cantarell,
+        "Open Sans",
+        "Helvetica Neue",
+        sans-serif;
+}
+h1 {
+    text-align: center;
+    color: rebeccapurple;
+}
+.switch-on,
+.switch-off,
+.switch-on__text {
+    margin-top: 100px;
+    margin-left: 50%;
+}
+
+.switch-on label,
+.switch-off label {
+    display: inline-flex;
+    align-items: center;
+    width: 60px;
+    height: 30px;
+    border-radius: 99px;
+    background-color: #f9f9f9;
+    border: 3px solid #e8e8e8;
+    user-select: none;
+}
+.switch-on label::before,
+.switch-off label::before {
+    content: "";
+    display: inline-block;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.5);
+    transition: ease 0.2s;
+}
+.switch-on [type="checkbox"]:checked + label::before,
+.switch-off [type="checkbox"]:checked + label::before {
+    transform: translateX(28px);
+}
+.switch-on [type="checkbox"]:checked + label {
+    background: #72e460;
+    border-color: #72e460;
+}
+.switch-off [type="checkbox"]:checked + label {
+    background: #cc1a1a;
+    border-color: #cc1a1a;
+}
+.switch-on__text label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    width: 80px;
+    height: 39px;
+    border-radius: 99px;
+    background: linear-gradient(to bottom, #2c2c2c, #474747);
+    border: 3px solid #4c4848;
+    color: #1a1a1a;
+    text-shadow: 0 1px 1px #6c6c6c;
+    font-size: 17px;
+    user-select: none;
+}
+.switch-on__text label::before {
+    content: "";
+    display: inline-block;
+    margin-left: 3px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.5);
+    transition: ease 0.2s;
+}
+.switch-on__text label::after {
+    content: "OFF";
+}
+.switch-on__text [type="checkbox"]:checked + label::before {
+    transform: translateX(39px);
+}
+.switch-on__text [type="checkbox"]:checked + label::after {
+    content: "ON";
+    transform: translateX(-33px);
+    color: #aaaaaa;
+}
+.switch-on__text [type="checkbox"]:checked + label {
+    background: linear-gradient(
+        to bottom,
+        #9a9a9a,
+        #d0d0d0,
+        #d1d1d1,
+        #dfdfdf,
+        #e6e6e6
+    );
+    border: 3px solid #dedede;
+}
