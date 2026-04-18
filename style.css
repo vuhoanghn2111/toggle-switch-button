@@ -71,8 +71,6 @@ h1 {
     border-radius: 99px;
     background: linear-gradient(to bottom, #2c2c2c, #474747);
     border: 3px solid #4c4848;
-    color: #1a1a1a;
-    text-shadow: 0 1px 1px #6c6c6c;
     font-size: 17px;
     user-select: none;
 }
@@ -89,6 +87,8 @@ h1 {
 }
 .switch-on__text label::after {
     content: "OFF";
+    color: #1a1a1a;
+    text-shadow: 0 1px 1px #6c6c6c;
 }
 .switch-on__text [type="checkbox"]:checked + label::before {
     transform: translateX(39px);
@@ -97,6 +97,7 @@ h1 {
     content: "ON";
     transform: translateX(-33px);
     color: #aaaaaa;
+    text-shadow: none;
 }
 .switch-on__text [type="checkbox"]:checked + label {
     background: linear-gradient(
